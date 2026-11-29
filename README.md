@@ -129,3 +129,13 @@ Frame it as: *"A standardised decision-tree-guided molecular docking protocol fo
 ---
 
 *Developed by Dr Nur 'Ainun Mokhtar · Faculty of Pharmacy · UiTM Bertam, Malaysia*
+
+---
+
+## Licence
+
+© 2026 Ts. Dr. Nur 'Ainun Mokhtar (Dr. NAM), Universiti Teknologi MARA.
+
+Shared under the [Creative Commons Attribution 4.0 licence (CC BY 4.0)](LICENSE). You are welcome to use, share and adapt it, including in your own classes. Please credit **NAM-DOCKeasy by Chemistry with Dr. NAM**.
+
+The Dr. NAM name, logo and mascot are not part of this licence.
